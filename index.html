@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>IKBall</title>
+</head>
+<body>
+    <header>
+        <img src="images/IKBALL_logo.png" class="recadre" alt="Logo IKBall">
+    </header>
+    <a href="#" onclick="verifierTuto(); return false;" alt="Introduction">
+        <img src="images/commencer.png" width="600px" height="auto" alt="Bouton pour commencer">
+    </a>
+
+    <script>
+        function verifierTuto() {
+            if (localStorage.getItem('tutoikball') === 'oui') {
+                window.location.href = "home.html";
+            } else {
+                window.location.href = "intro.html";
+            }
+        }
+    </script>
+</body>
+</html>
