@@ -43,3 +43,10 @@ body {
 .poulet{
     margin-top: 120px;
 }
+.popo{
+    margin-top: 120px;
+}
+.card_grey{
+    filter: grayscale(100%);
+    opacity: 0.4;
+}

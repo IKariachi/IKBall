@@ -1,12 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
 </head>
 <body>
-    <img src="images/packclassic.png" class="poulet" width="500px" height="auto">
+
+  <img id="pack" src="images/packclassic.png" width="550px" onclick="this.style.display='none'; document.getElementById('cartes').style.display='block';">
+
+  <div id="cartes" style="display: none;">
+    <img src="cartes/AlexanderLind.png" class="popo" width="200px">
+    <img src="cartes/AnsuFati.png" class="popo" width="200px">
+    <img src="cartes/AnthonyMartial.png" class="popo" width="200px">
+    <img src="cartes/BenjaminStambouli.png" class="popo" width="200px">
+    <img src="cartes/BounaSarr.png" class="popo" width="200px">
+    <br>
+    <img src="cartes/LassanaCoulibaly.png" class="popo" width="200px">
+    <img src="cartes/LoicNego.png" class="popo" width="200px">
+    <img src="cartes/MykhailoMudryk.png" class="popo" width="200px">
+    <img src="cartes/NicolasPepe.png" class="popo" width="200px">
+    <img src="cartes/AnthonyPhilips.png" class="popo" width="200px">
+    <br>
+    <img src="images/Obtenir.png" width="560px" onclick="let save = JSON.parse(localStorage.getItem('save')) || []; save = save.concat(['lind', 'fati', 'martial', 'stambouli', 'sarr', 'coulibaly', 'nego', 'mudryk', 'pepe', 'philips']); localStorage.setItem('save', JSON.stringify(save)); window.location.href = 'mescartes.html?save=' + save.join(',');">
+  </div>
+
 </body>
 </html>
