@@ -1,16 +1,22 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>IKBall</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>IKBall</title>
+  <script>
+    const url = new URLSearchParams(window.location.search);
+    if (url.get('tuto') === 'oui') localStorage.setItem('tuto_fini', 'oui');
+    if (localStorage.getItem('tuto_fini') === 'oui') window.location.href = "home.html";
+  </script>
 </head>
 <body>
-    <header>
-        <img src="images/IKBALL_logo.png" class="recadre" alt="Logo IKBall">
-    </header>
-    <a href="./home.html">
-        <img src="images/commencer.png" width="600px" height="auto" alt="Bouton pour commencer">
+  <header>
+    <img src="images/IKBALL_logo.png" class="recadre" alt="Logo IKBall">
+  </header>
+  <a href="intro.html">
+    <img src="images/commencer.png" width="600px" height="auto" alt="Bouton pour commencer">
+  </a>
 </body>
 </html>

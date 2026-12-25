@@ -1,42 +1,38 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intro - IKBall</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intro - IKBall</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="images/IKBALL_logo.png" class="image" alt="Logo IKBall" width="200px" height="auto">
-</header>  
-    <a>
-      <img src="images/accueil.png" alt="Accueil" class="su">
-    </a>
-    <a>
-        <img src="images/mescartes.png" alt="Mes Cartes" class="su">
-    </a>
-    <a href="shop.html">
-        <img src="images/boutique.png" alt="Boutique" class="su">
-    </a>
-    <a>
-        <img src="images/parametres.png" alt="Paramètres" class="su">
-    </a>
-    <br>
-    <br>
-    <h1 class="title">Accueil</h1>
-    <br>
-    <a href="intro2.html">
-        <img src="images/10 Cartes classique offertes.png" class="soulant" width="670px" height="auto">
-    </a>
-    <img id="introperso" src="images/Salut à toi bienvenue dans le tuto.png" class="zidane" width="500px" height="auto">
-<script>
-    setTimeout(function() {
-        document.getElementById("introperso").src = "images/On va commencer.png";
-    }, 4000)
-    setTimeout(function() {
-        document.getElementById("introperso").src = "images/Appuie sur l'affiche.png";
-    }, 8000)
-</script>
+  <header>
+    <img src="images/IKBALL_logo.png" class="image" alt="Logo IKBall" width="200px" height="auto">
+  </header>
+  <a href="index.html?tuto=oui">
+    <img src="images/accueil.png" alt="Accueil" class="su">
+  </a>
+  <a href="mescartes.html">
+    <img src="images/mescartes.png" alt="Mes Cartes" class="su">
+  </a>
+  <a href="shop.html">
+    <img src="images/boutique.png" alt="Boutique" class="su">
+  </a>
+  <a>
+    <img src="images/parametres.png" alt="Paramètres" class="su">
+  </a>
+  <br>
+  <br>
+  <h1 class="title">Accueil</h1>
+  <br>
+  <a>
+    <img src="images/10 Cartes classique offertes.png" class="soulant" width="670px" height="auto">
+  </a>
+
+  <script>
+    const save = new URLSearchParams(window.location.search).get('save');
+    if (save) localStorage.setItem('save', JSON.stringify(save.split(',')));
+  </script>
 </body>
 </html>
